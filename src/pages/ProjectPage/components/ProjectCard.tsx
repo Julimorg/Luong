@@ -11,7 +11,7 @@ import { ProjectImage } from "./ProjectImage";
 // Màu chấm trạng thái — chỉ dùng trong file này.
 const STATUS_DOT: Record<Project["status"], string> = {
   "Hoàn thành": "#22c55e",
-  "Đang thi công": GOLD,
+  "Dự án sắp tới": GOLD,
 };
 
 function CardMetric({

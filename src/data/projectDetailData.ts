@@ -19,7 +19,7 @@ export interface ProjectDetail {
   overviewImage?: string;
   location: string;
   capacity: string;
-  status: "Hoàn thành" | "Đang thi công";
+  status: "Hoàn thành" | "Dự án sắp tới";
   /** Mốc bàn giao, hoặc "Đang triển khai" khi hồ sơ chưa chốt ngày. */
   completedAt?: string;
   client: string;
@@ -214,7 +214,7 @@ export const projectDetails: Record<number, ProjectDetail> = {
     overviewImage: "/du-an/nha-xuong-hiep-hoa-phat/tong.webp",
     location: "Đồng Nai",
     capacity: "1,5 MWp",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     completedAt: "Đang triển khai",
     client: "Đang cập nhật",
     stats: [
@@ -246,7 +246,7 @@ export const projectDetails: Record<number, ProjectDetail> = {
     overviewImage: "/du-an/toa-nha-van-phong-tp-hcm-85-kwp/tong.webp",
     location: "TP.HCM",
     capacity: "85 kWp",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     completedAt: "Đang triển khai",
     client: "Đang cập nhật",
     stats: [
@@ -278,7 +278,7 @@ export const projectDetails: Record<number, ProjectDetail> = {
     overviewImage: "/du-an/toa-nha-van-phong-tp-hcm-40-kwp/tong.webp",
     location: "TP.HCM",
     capacity: "40 kWp",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     completedAt: "Đang triển khai",
     client: "Tòa nhà văn phòng tại TP.HCM",
     stats: [
@@ -299,6 +299,119 @@ export const projectDetails: Record<number, ProjectDetail> = {
     gallery: [
       "/du-an/toa-nha-van-phong-tp-hcm-40-kwp/phu-1.webp",
       "/du-an/toa-nha-van-phong-tp-hcm-40-kwp/phu-2.webp",
+    ],
+  },
+
+  9: {
+    id: 9,
+    title: "Nhà phố 11,34 kWp – Dĩ An, TP.HCM",
+    subtitle: "Giải pháp điện mặt trời kết hợp lưu trữ tối ưu cho nhà phố",
+    heroImage: "/du-an/nha-pho-di-an-11-kwp/tong.webp",
+    overviewImage: "/du-an/nha-pho-di-an-11-kwp/tong.webp",
+    location: "Dĩ An, TP.HCM",
+    capacity: "11,34 kWp",
+    status: "Hoàn thành",
+    completedAt: "17/10/2026",
+    client: "Hộ gia đình",
+    stats: [
+      { label: "Công suất lắp đặt", value: "11,34", unit: "kWp" },
+      { label: "Dung lượng lưu trữ", value: "16", unit: "kWh" },
+      { label: "Số tấm pin", value: "18", unit: "tấm" },
+      { label: "Số inverter", value: "01", unit: "bộ" },
+    ],
+    overview:
+      "Dự án điện mặt trời áp mái 11,34 kWp tại nhà phố – Dĩ An, TP.HCM được Việt Hùng Solar triển khai nhằm đáp ứng nhu cầu sử dụng điện sinh hoạt, giảm chi phí tiền điện và tăng khả năng chủ động năng lượng cho gia đình. Thay vì lắp đặt trực tiếp theo độ nghiêng của mái tôn hiện hữu, hệ thống được thiết kế khung đỡ gia cố riêng, tối ưu hướng đón nắng và góc lắp đặt tấm pin, góp phần nâng cao hiệu quả khai thác năng lượng mặt trời. Hệ thống sử dụng 18 tấm pin GP Solar công suất 630Wp, kết hợp 01 inverter Hybrid Luxpower TriP2-LB-3P 12 kW 3 pha và 01 pin lưu trữ Luxpower PGEM MAX 16 kWh. Giải pháp giúp tận dụng nguồn điện mặt trời vào ban ngày, lưu trữ năng lượng dư thừa để sử dụng ngoài giờ nắng, đồng thời hỗ trợ nguồn điện dự phòng cho các thiết bị phù hợp khi xảy ra mất điện.",
+    projectKind: "Điện mặt trời áp mái có lưu trữ",
+    storage: "16 kWh",
+    highlightTitle: "Giải pháp điện mặt trời kết hợp lưu trữ tối ưu cho nhà phố",
+    highlightText:
+      "Tối ưu hướng đón nắng, nâng cao hiệu quả khai thác năng lượng và chủ động nguồn điện sinh hoạt",
+    equipment: [
+      "Hệ thống điện mặt trời áp mái 11,34 kWp kết hợp lưu trữ 16 kWh",
+      "01 inverter Luxpower TriP2-LB-3P 12K",
+      "01 pin lưu trữ Luxpower PGEM MAX 16 kWh",
+      "18 tấm pin GP Solar 630Wp",
+    ],
+    gallery: [
+      "/du-an/nha-pho-di-an-11-kwp/phu-1.webp",
+      "/du-an/nha-pho-di-an-11-kwp/phu-2.webp",
+      "/du-an/nha-pho-di-an-11-kwp/phu-3.webp",
+      "/du-an/nha-pho-di-an-11-kwp/phu-4.webp",
+      "/du-an/nha-pho-di-an-11-kwp/phu-5.webp",
+    ],
+  },
+
+  10: {
+    id: 10,
+    title: "Nhà phố 15,48 kWp – Dĩ An, TP.HCM",
+    subtitle: "Hòa lưới trước – Lưu trữ sau",
+    heroImage: "/du-an/nha-pho-di-an-15-kwp/tong.webp",
+    overviewImage: "/du-an/nha-pho-di-an-15-kwp/tong.webp",
+    location: "Dĩ An, TP.HCM",
+    capacity: "15,48 kWp",
+    status: "Hoàn thành",
+    completedAt: "25/11/2026",
+    client: "Hộ gia đình",
+    stats: [
+      { label: "Công suất lắp đặt", value: "15,48", unit: "kWp" },
+      { label: "Số tấm pin", value: "24", unit: "tấm" },
+      { label: "Số inverter", value: "01", unit: "bộ" },
+    ],
+    overview:
+      "Dự án điện mặt trời áp mái 15,48 kWp tại nhà phố – Dĩ An, TP.HCM được Việt Hùng Solar triển khai theo phương án đầu tư từng giai đoạn, ưu tiên khai thác điện mặt trời ban ngày và sẵn sàng mở rộng lưu trữ trong tương lai. Phương án thi công kết hợp lắp đặt trực tiếp trên mái tôn phía trước và thiết kế hệ khung đỡ tối ưu hướng đón nắng phía sau, giúp tận dụng diện tích mái và nâng cao hiệu quả khai thác năng lượng. Hệ thống sử dụng 24 tấm pin TCL Solar công suất 645Wp, kết hợp 01 inverter Hybrid GoodWe GW10K-ES-C10 10 kW một pha. Với định hướng hòa lưới trước – lưu trữ sau, khách hàng có thể giảm chi phí tiền điện ngay từ giai đoạn đầu, đồng thời chủ động bổ sung pin lưu trữ tương thích khi có nhu cầu mà không cần thay thế biến tần hiện hữu.",
+    projectKind: "Điện mặt trời áp mái hòa lưới, sẵn sàng nâng cấp lưu trữ",
+    storage: "Chưa lắp đặt – Sẵn sàng nâng cấp",
+    highlightTitle: "Hòa lưới trước – Lưu trữ sau",
+    highlightText:
+      "Tối ưu chi phí đầu tư ban đầu, tiết kiệm điện năng hôm nay và chủ động mở rộng lưu trữ trong tương lai",
+    equipment: [
+      "Hệ thống điện mặt trời áp mái 15,48 kWp sẵn sàng nâng cấp lưu trữ",
+      "01 inverter Hybrid GoodWe GW10K-ES-C10 10 kW 1 pha",
+      "24 tấm pin TCL Solar 645Wp",
+    ],
+    gallery: [
+      "/du-an/nha-pho-di-an-15-kwp/phu-1.webp",
+      "/du-an/nha-pho-di-an-15-kwp/phu-2.webp",
+      "/du-an/nha-pho-di-an-15-kwp/phu-3.webp",
+      "/du-an/nha-pho-di-an-15-kwp/phu-4.webp",
+      "/du-an/nha-pho-di-an-15-kwp/phu-5.webp",
+    ],
+  },
+
+  11: {
+    id: 11,
+    title: "Trường học 23,22 kWp – Lái Thiêu, TP.HCM",
+    subtitle: "Giải pháp năng lượng bền vững cho cơ sở giáo dục",
+    heroImage: "/du-an/truong-hoc-lai-thieu-23-kwp/tong.webp",
+    overviewImage: "/du-an/truong-hoc-lai-thieu-23-kwp/tong.webp",
+    location: "Lái Thiêu, TP.HCM",
+    capacity: "23,22 kWp",
+    status: "Hoàn thành",
+    completedAt: "07/11/2026",
+    client: "Trường học",
+    stats: [
+      { label: "Công suất lắp đặt", value: "23,22", unit: "kWp" },
+      { label: "Dung lượng lưu trữ", value: "16", unit: "kWh" },
+      { label: "Số tấm pin", value: "36", unit: "tấm" },
+      { label: "Số inverter", value: "01", unit: "bộ" },
+    ],
+    overview:
+      "Dự án điện mặt trời áp mái 23,22 kWp tại trường học – Lái Thiêu, TP.HCM được Việt Hùng Solar triển khai nhằm tối ưu chi phí điện năng phục vụ hoạt động giảng dạy và vận hành cơ sở giáo dục. Hệ thống được lắp đặt trực tiếp trên mái tôn hiện hữu có hướng đón nắng thuận lợi, giúp tận dụng tối đa không gian mái và nâng cao hiệu quả khai thác năng lượng mặt trời. Hệ thống sử dụng 36 tấm pin TCL Solar công suất 645Wp, kết hợp 01 inverter Hybrid GoodWe GW20K-ET-L-G10 20 kW 3 pha và 01 pin lưu trữ GG POWER ENERGYHUB S16 Pre 16 kWh. Với đặc thù tiêu thụ điện tập trung vào ban ngày, giải pháp giúp giảm lượng điện mua từ lưới, lưu trữ năng lượng dư thừa và tăng khả năng chủ động nguồn điện trong quá trình vận hành.",
+    projectKind: "Điện mặt trời áp mái có lưu trữ",
+    storage: "16 kWh",
+    highlightTitle: "Giải pháp năng lượng bền vững cho cơ sở giáo dục",
+    highlightText:
+      "Tối ưu chi phí điện năng, chủ động nguồn điện và hướng đến môi trường giáo dục xanh",
+    equipment: [
+      "Hệ thống điện mặt trời áp mái 23,22 kWp kết hợp lưu trữ 16 kWh",
+      "01 inverter GoodWe GW20K-ET-L-G10 20 kW 3 pha",
+      "01 pin lưu trữ GG POWER ENERGYHUB S16 Pre 16 kWh",
+      "36 tấm pin TCL Solar 645Wp",
+    ],
+    gallery: [
+      "/du-an/truong-hoc-lai-thieu-23-kwp/phu-1.webp",
+      "/du-an/truong-hoc-lai-thieu-23-kwp/phu-2.webp",
+      "/du-an/truong-hoc-lai-thieu-23-kwp/phu-3.webp",
     ],
   },
 
