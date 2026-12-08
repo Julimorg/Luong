@@ -11,7 +11,7 @@ export const projectsBreadcrumb = [
 export const projectsHero = {
   eyebrow: "Dự án tiêu biểu",
   headline: "Công trình điện mặt trời",
-  headlineAccent: "VIETHUNGSOLAR đã bàn giao",
+  headlineAccent: "Việt Hùng Solar đã triển khai",
   description:
     "Từ nhà xưởng hàng MWp đến hệ áp mái hộ gia đình — mỗi dự án đều được khảo sát, thiết kế và thi công theo cùng một tiêu chuẩn kỹ thuật.",
   backgroundImage: "/du-an/nha-xuong-hieu-linh/tong.webp",
