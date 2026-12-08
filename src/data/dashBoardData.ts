@@ -155,18 +155,31 @@ export const projectsSection = {
 
 // Thẻ dự án hiển thị ở trang chủ lấy thẳng từ dữ liệu trang Dự án
 // (src/data/projectData.ts) để hai trang không bao giờ lệch nhau.
-// HOME_PROJECT_COUNT quyết định lấy bao nhiêu dự án đầu danh sách.
-const HOME_PROJECT_COUNT = 4;
+// Muốn đổi dự án nào lên trang chủ thì sửa đúng danh sách id bên dưới,
+// thứ tự trong mảng chính là thứ tự hiển thị.
+const HOME_PROJECT_IDS = [
+  1, // Nhà xưởng Hiếu Linh – 1 MWp
+  2, // Nhà hàng Song Phát 2 – 220 kWp
+  11, // Trường học Lái Thiêu – 23,22 kWp
+  10, // Nhà phố Dĩ An – 15,48 kWp
+];
 
-export const projectCards = projects.slice(0, HOME_PROJECT_COUNT).map((p) => ({
-  id: p.id,
-  image: p.image,
-  title: p.title,
-  capacity: p.capacity,
-  status: p.status,
-  /** Đường dẫn sang trang chi tiết dự án. */
-  to: `/du-an/${p.id}`,
-}));
+export const projectCards = HOME_PROJECT_IDS.flatMap((id) => {
+  const p = projects.find((item) => item.id === id);
+  // Id không khớp dự án nào thì bỏ qua, tránh dựng ra thẻ rỗng.
+  if (!p) return [];
+  return [
+    {
+      id: p.id,
+      image: p.image,
+      title: p.title,
+      capacity: p.capacity,
+      status: p.status,
+      /** Đường dẫn sang trang chi tiết dự án. */
+      to: `/du-an/${p.id}`,
+    },
+  ];
+});
 
 // ---------- FEATURED BRANDS (Nhãn hàng nổi bật) ----------
 export const featuredBrandsSection = {
