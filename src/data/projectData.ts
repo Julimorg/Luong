@@ -193,6 +193,51 @@ export const projects: Project[] = [
     status: "Đang thi công",
     client: "Tòa nhà văn phòng tại TP.HCM",
   },
+  {
+    id: 9,
+    category: "ho-gia-dinh",
+    image: "/du-an/nha-pho-di-an-11-kwp/tong.webp",
+    title: "Nhà phố 11,34 kWp – Dĩ An, TP.HCM",
+    summary:
+      "Tối ưu hướng đón nắng, nâng cao hiệu quả khai thác năng lượng và chủ động nguồn điện sinh hoạt",
+    capacity: "11,34 kWp",
+    capacityKwp: 11.34,
+    location: "TP.HCM",
+    panelCount: "18 tấm pin",
+    timeline: "17/10/2026",
+    status: "Hoàn thành",
+    client: "Hộ gia đình",
+  },
+  {
+    id: 10,
+    category: "ho-gia-dinh",
+    image: "/du-an/nha-pho-di-an-15-kwp/tong.webp",
+    title: "Nhà phố 15,48 kWp – Dĩ An, TP.HCM",
+    summary:
+      "Tối ưu chi phí đầu tư ban đầu, tiết kiệm điện năng hôm nay và chủ động mở rộng lưu trữ trong tương lai",
+    capacity: "15,48 kWp",
+    capacityKwp: 15.48,
+    location: "TP.HCM",
+    panelCount: "24 tấm pin",
+    timeline: "25/11/2026",
+    status: "Hoàn thành",
+    client: "Hộ gia đình",
+  },
+  {
+    id: 11,
+    category: "doanh-nghiep",
+    image: "/du-an/truong-hoc-lai-thieu-23-kwp/tong.webp",
+    title: "Trường học 23,22 kWp – Lái Thiêu, TP.HCM",
+    summary:
+      "Tối ưu chi phí điện năng, chủ động nguồn điện và hướng đến môi trường giáo dục xanh",
+    capacity: "23,22 kWp",
+    capacityKwp: 23.22,
+    location: "TP.HCM",
+    panelCount: "36 tấm pin",
+    timeline: "07/11/2026",
+    status: "Hoàn thành",
+    client: "Trường học",
+  },
 ];
 
 // ---------- DẢI SỐ LIỆU DƯỚI HERO ----------
