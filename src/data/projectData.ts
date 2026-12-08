@@ -29,7 +29,7 @@ export const categoryLabels: Record<ProjectCategory, string> = {
   "ho-gia-dinh": "Hộ gia đình",
 };
 
-export type ProjectStatus = "Hoàn thành" | "Đang thi công";
+export type ProjectStatus = "Hoàn thành" | "Dự án sắp tới";
 
 export type ProjectFilterValue = "all" | "completed" | "in-progress";
 
@@ -160,7 +160,7 @@ export const projects: Project[] = [
     location: "Đồng Nai",
     panelCount: "2.290 tấm pin",
     timeline: "Đang triển khai",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     client: "Đang cập nhật",
   },
   {
@@ -175,7 +175,7 @@ export const projects: Project[] = [
     location: "TP.HCM",
     panelCount: "132 tấm pin",
     timeline: "Đang triển khai",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     client: "Đang cập nhật",
   },
   {
@@ -190,7 +190,7 @@ export const projects: Project[] = [
     location: "TP.HCM",
     panelCount: "62 tấm pin",
     timeline: "Đang triển khai",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     client: "Tòa nhà văn phòng tại TP.HCM",
   },
   {

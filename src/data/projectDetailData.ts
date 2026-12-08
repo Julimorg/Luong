@@ -19,7 +19,7 @@ export interface ProjectDetail {
   overviewImage?: string;
   location: string;
   capacity: string;
-  status: "Hoàn thành" | "Đang thi công";
+  status: "Hoàn thành" | "Dự án sắp tới";
   /** Mốc bàn giao, hoặc "Đang triển khai" khi hồ sơ chưa chốt ngày. */
   completedAt?: string;
   client: string;
@@ -214,7 +214,7 @@ export const projectDetails: Record<number, ProjectDetail> = {
     overviewImage: "/du-an/nha-xuong-hiep-hoa-phat/tong.webp",
     location: "Đồng Nai",
     capacity: "1,5 MWp",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     completedAt: "Đang triển khai",
     client: "Đang cập nhật",
     stats: [
@@ -246,7 +246,7 @@ export const projectDetails: Record<number, ProjectDetail> = {
     overviewImage: "/du-an/toa-nha-van-phong-tp-hcm-85-kwp/tong.webp",
     location: "TP.HCM",
     capacity: "85 kWp",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     completedAt: "Đang triển khai",
     client: "Đang cập nhật",
     stats: [
@@ -278,7 +278,7 @@ export const projectDetails: Record<number, ProjectDetail> = {
     overviewImage: "/du-an/toa-nha-van-phong-tp-hcm-40-kwp/tong.webp",
     location: "TP.HCM",
     capacity: "40 kWp",
-    status: "Đang thi công",
+    status: "Dự án sắp tới",
     completedAt: "Đang triển khai",
     client: "Tòa nhà văn phòng tại TP.HCM",
     stats: [

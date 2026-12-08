@@ -103,7 +103,7 @@ export default function ProjectsPage() {
     () => ({
       all: projects.length,
       completed: projects.filter((p) => p.status === "Hoàn thành").length,
-      "in-progress": projects.filter((p) => p.status === "Đang thi công").length,
+      "in-progress": projects.filter((p) => p.status === "Dự án sắp tới").length,
     }),
     [],
   );
@@ -114,7 +114,7 @@ export default function ProjectsPage() {
         const matchStatus =
           status === "all" ||
           (status === "completed" && p.status === "Hoàn thành") ||
-          (status === "in-progress" && p.status === "Đang thi công");
+          (status === "in-progress" && p.status === "Dự án sắp tới");
         const matchCategory = category === "all" || p.category === category;
         return matchStatus && matchCategory;
       }),
